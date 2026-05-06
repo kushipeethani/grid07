@@ -1,0 +1,22 @@
+# Environment / secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# ChromaDB local persistence (if ever switched from ephemeral)
+chroma_db/
+
+# Logs (optional — remove if you want to commit sample logs)
+# logs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
